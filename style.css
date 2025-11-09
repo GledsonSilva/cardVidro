@@ -1,0 +1,90 @@
+/* ======= Estilo Base ======= */
+body {
+  background: linear-gradient(135deg, #0b1a33, #142850);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+}
+
+/* ======= Cartão Principal ======= */
+.download-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 30px;
+  width: 340px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.download-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.download-card h4 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ======= Botões ======= */
+.platform-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.platform-buttons button {
+  flex: 1;
+  min-width: 120px;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 0;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.platform-buttons button i {
+  font-size: 1.2rem;
+}
+
+.platform-buttons button.active {
+  background: #007bff;
+}
+
+.platform-buttons button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* ======= QR Code ======= */
+.qr-container img {
+  width: 180px;
+  height: 180px;
+  border-radius: 10px;
+  background: #fff;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.qr-container img:hover {
+  transform: scale(1.05);
+}
+
+/* ======= Rodapé ======= */
+.footer-text {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 15px;
+}
